@@ -21,5 +21,3 @@ Set `tgb` in `.env`, then run `start.bat`. Send `/start` and a YouTube link to t
 - Temporary files are removed after each request
 - Python dependencies are `python-telegram-bot` and `yt-dlp`, listed in `requirements.txt`
 
-Run tests with `& .\.venv\Scripts\python.exe -B -m unittest -v`
-
